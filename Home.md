@@ -6,8 +6,13 @@ of text laid out... [Read more WhatisHTML5.pdf](https://trello-attachments.s3.am
 
 ### HTML Components
 ↪HTML elements (objects)
+
 ↪[Global attributes](https://www.w3schools.com/tags/ref_standardattributes.asp) and element-specific attributes (properties)
+
 ↪[HTML doctypes](https://www.w3schools.com/tags/ref_html_dtd.asp)
+
 ↪[HTML character sets](https://www.w3schools.com/tags/ref_charactersets.asp)
+
 ↪[HTML language codes](https://www.w3schools.com/tags/ref_language_codes.asp)
+
 ↪[HTTP messages](https://www.w3schools.com/tags/ref_httpmessages.asp)
