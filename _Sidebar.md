@@ -1,5 +1,6 @@
 Table of Content
 
-[home](home)
+* [home](home)
+* [page 1](page01)
 
-[page 1](page01)
+***
