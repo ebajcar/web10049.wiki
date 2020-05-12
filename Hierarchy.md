@@ -5,7 +5,7 @@ Graphs are discrete structures consisting of vertices and edges that connect the
 
 Problems in almost every conceivable discipline can be solved using graph models. Using graph models, we can determine whether it is possible to walk down all the streets in a city without going down a street twice, and we can find the number of colors needed to color the regions of a map. Graphs can be used to determine whether a circuit can be implemented on a planar circuit board. We can distinguish between two chemical compounds with the same molecular formula but different structures using graphs. We can determine whether two computers are connected by a communications link using graph models of computer networks. Graphs with weights assigned to their edges can be used to solve problems such as finding the shortest path between two cities in a transportation network. We can also use graphs to schedule exams and assign channels to television stations.
 
-![image]()
+![image](https://github.com/ebajcar/web10049/blob/master/images/graphExample.jpg)
 
 This computer network can be modeled using a graph in which the vertices (or nodes) of the graph represent the data centers and the edges represent communication links.
 
