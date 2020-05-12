@@ -4,7 +4,7 @@
 > Table of Contents, Questions, Key Terms, and Excerpts can be accessed  [HERE](https://docs.google.com/document/d/1Q5MxieVdEepj5inh3sT9GrRAB0pqYQENe8bndw4tKMM/edit?usp=sharing).
 
 [**Chapter 2, How the Web Works, Fundamentals of Web Development** Connolly & Hoar)](https://drive.google.com/file/d/0B6oTn8-TJQCZOVl0NmZYdll3djQ/view)
-Table of Contents, Questions, Key Terms,  and Excerpts can be accessed  [HERE](https://docs.google.com/document/d/1d4QqKw7lFp1lIpXTpSKcr0sapm2XLlTAWnbI-K0VlgE)
+> Table of Contents, Questions, Key Terms,  and Excerpts can be accessed  [HERE](https://docs.google.com/document/d/1d4QqKw7lFp1lIpXTpSKcr0sapm2XLlTAWnbI-K0VlgE)
 
 [**Computer programming** (wikiwand.com)](https://www.wikiwand.com/en/Computer_programming)
 >Computer programming (often shortened to programming) is a process that leads from an original formulation of a computing problem to executable computer programs. Programming involves activities...
