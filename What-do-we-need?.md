@@ -1,6 +1,4 @@
-## Development environment
-
-### What do we need?
+## What do we need?
 1. computer with a web browser, 
 2. computer with a web server, 
 3. text editor to create the pages,  
