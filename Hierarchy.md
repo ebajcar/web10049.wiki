@@ -26,7 +26,7 @@ Trees were used as long ago as 1857, when the English mathematician Arthur Cayle
 
 A rooted tree is a tree in which one vertex has been designated as the root and every edge is directed away from the root. A vertex of a rooted tree is called a leaf if it has no children. Vertices that have children are called internal vertices. The root is an internal vertex unless it is the only vertex in the graph, in which case it is a leaf. The level of a vertex v in a rooted tree is the length of the unique path from the root to this vertex. The level of the root is defined to be zero. The height of a rooted tree is the maximum of the levels of vertices. In other words, the height of a rooted tree is the length of the longest path from the root to any vertex.
 
-![image]()
+![image](https://github.com/ebajcar/web10049/blob/master/images/treeT.png)
 
 The terminology for trees has botanical and genealogical origins.
 
