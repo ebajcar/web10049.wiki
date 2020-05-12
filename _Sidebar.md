@@ -1,6 +1,6 @@
-Table of Content
+## Links
 
-* [home](home)
-* [What do we need?](What do we need?)
+* [W3C](https://www.w3.org/)
+* [MDN](https://developer.mozilla.org/en-US/)
 
 ***
