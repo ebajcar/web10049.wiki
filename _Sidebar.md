@@ -1,6 +1,6 @@
 ## Links
-[W3C](https://www.w3.org/)
-[MDN](https://developer.mozilla.org/en-US/)
----
+
+- [W3C](https://www.w3.org/)
+- [MDN](https://developer.mozilla.org/en-US/)
 
 
